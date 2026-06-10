@@ -25,9 +25,9 @@ function App() {
   }, [length, numberAllowed, charAllowed, setPassword])
 
   const copyPasswordToClipboard = useCallback(() => {
-    passwordRef.current?.select();
-    passwordRef.current?.setSelectionRange(0,999);
-    window.navigator.clipboard.writeText(password)
+    passwordRef.current?.select(); //copy press karne pe blue ho jayega
+    passwordRef.current?.setSelectionRange(0,999); // sirf yahi se yahi blue hoga
+    window.navigator.clipboard.writeText(password) //windowq object use karke write text
   }, [password])
 
   useEffect(()=> {
